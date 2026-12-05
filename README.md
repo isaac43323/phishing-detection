@@ -25,5 +25,5 @@ https://www.kaggle.com/datasets/shashwatwork/web-page-phishing-detection-dataset
 
 I trained and tuned the random forest, evaluated it against our baseline classifiers, 
 and analyzed model behavior using regression coefficients, decision tree rules, and SHAP. 
-I also compared the SHAP findings with the team’s permutation feature importance results 
+I also compared the SHAP findings with the permutation feature importance results 
 and contributed to the technical report.
